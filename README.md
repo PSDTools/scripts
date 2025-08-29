@@ -1,0 +1,2 @@
+# scripts
+macOS management
